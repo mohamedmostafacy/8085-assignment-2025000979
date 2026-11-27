@@ -1,12 +1,10 @@
 # Intel 8085 Assembly Assignment
 
-* **Name:** Mohamed Mostafa Mohamed
-* **Student ID:** 2025000979
-* **Section: 1**
+- **Name:** Mohamed Mostafa Mohamed
+- **Student ID:** 2025000979
+- **Section/Group:** 1
 
 ## Files
-
-* `q1\_add\_carry.asm` - 8-bit addition with carry
-* `q2.asm` - 1's and 2's complement
-* `q3.asm` - count even and odd numbers
-
+- `q1_add_carry.asm` - 8-bit addition with carry
+- `q2_complement.asm` - 1's and 2's complement
+- `q3_even_odd.asm` - count even and odd numbers
