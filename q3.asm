@@ -1,0 +1,31 @@
+; Name: Mohamed Mostafa Mohamed
+; Student ID: 2025000979
+; Section: S1
+; Question: 3
+
+LDA 2500H
+MOV C, A
+LXI H, 2501H
+MVI D, 00H
+MVI E, 00H
+
+LOOP:
+MOV A, M
+ANI 01H
+JNZ ODDNUM
+INR D
+JMP NEXT
+
+ODDNUM:
+INR E
+
+NEXT:
+INX H
+DCR C
+JNZ LOOP
+
+MOV A, D
+STA 2600H
+MOV A, E
+STA 2601H
+HLT
